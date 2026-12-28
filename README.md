@@ -1,10 +1,16 @@
-# 小果影视 3.1.1（二改）
+# 小果影视 3.2.0（二改）
 
 ## 介绍视频
 
 <a href="docs/xiaoguo-intro.mp4"><img src="docs/xiaoguo-intro.gif" alt="小果影视介绍视频" width="100%"></a>
 
 点击动图看带背景音乐的完整视频。
+
+## 3.2.0 更新
+
+- 新增 Telegram 频道，可 TDLib 登录
+- 内置红果更新上游版
+- 修复已知问题
 
 ## 3.1.1 更新
 
@@ -102,5 +108,5 @@ Han1meViewer 排版、顶部随机轮播、最新里番播放量/时长/作者/�
 
 ## 下载
 
-下载：[v3.0.0 Release](https://github.com/Mnyyds/guoapp/releases/tag/v3.0.0)，附件 `guoapp-3.0.0.apk`（约 67 MB，arm64）。同签名可覆盖升级保留数据。
-SHA256: `81ac28e56537249c9e96aefd440cd457a619cefcdc3ff9a9bdc5c35c04749fc4`
+下载：[v3.2.0 Release](https://github.com/Mnyyds/guoapp/releases/tag/v3.2.0)，附件 `guoapp-3.2.0.apk`（约 74 MB，arm64）。同签名可覆盖升级保留数据。
+SHA256: `11b19bf5d53e2e9c48915de8d8553264a20ac280ec5fd1497b82a88517abfa87`
