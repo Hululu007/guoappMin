@@ -1,10 +1,14 @@
-# 小果影视 3.2.2（二改）
+# 小果影视 3.2.3（二改）
 
 ## 介绍视频
 
 <a href="docs/xiaoguo-intro.mp4"><img src="docs/xiaoguo-intro.gif" alt="小果影视介绍视频" width="100%"></a>
 
 点击动图看带背景音乐的完整视频。
+
+## 3.2.3 更新
+
+- 修复频道已知问题
 
 ## 3.2.2 更新
 
@@ -107,5 +111,5 @@ Han1meViewer 排版、顶部随机轮播、最新里番播放量/时长/作者/�
 
 ## 下载
 
-下载：[v3.2.1 Release](https://github.com/Mnyyds/guoapp/releases/tag/v3.2.1)，附件 `guoapp-3.2.1.apk`（约 74 MB，arm64）。同签名可覆盖升级保留数据。
-SHA256: `2a7dd27cee8a90ed504bfd6685d6f278f6d70bfe79ba8d55434b68ddd23aa616`
+下载：[v3.2.3 Release](https://github.com/Mnyyds/guoapp/releases/tag/v3.2.3)，附件 `guoapp-3.2.3.apk`（约 74 MB，arm64）。同签名可覆盖升级保留数据。
+SHA256: `ef5ebf69069f12f861b8b1c466a08cb45b24c079a25b93a8d951716b06197eb7`
