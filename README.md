@@ -2,7 +2,7 @@
 
 ## 介绍视频
 
-<a href="docs/xiaoguo-intro.mp4"><img src="docs/xiaoguo-intro.gif" alt="果映介绍视频" width="100%"></a>
+<a href="docs/xiaoguo-intro.mp4"><img src="docs/guoying-intro.gif" alt="果映介绍视频" width="100%"></a>
 
 点击动图看带背景音乐的完整视频。
 
