@@ -4,6 +4,14 @@
 
 <img src="docs/guoying-intro.gif" alt="果映介绍视频" width="100%">
 
+## ⭐ 模块订阅链接
+
+**复制下面链接，到果映「模块 → 模块仓库」添加订阅，即可安装和更新全部模块：**
+
+```
+https://raw.githubusercontent.com/Mnyyds/guoapp-modules-index/main/index.json
+```
+
 ## 3.2.4 更新
 
 - 全新 APP 图标、名称与开屏动画。
